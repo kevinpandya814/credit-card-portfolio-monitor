@@ -1,0 +1,501 @@
+customer_id,segment,acquisition_channel,credit_limit,risk_tier,risk_tier_label,tenure_months,age_band
+CUST_0001,Mass Market,Branch,8102,2,Medium Risk,36,18-25
+CUST_0002,High Net Worth,Online,41896,2,Medium Risk,77,36-45
+CUST_0003,Emerging Affluent,Online,22875,2,Medium Risk,78,26-35
+CUST_0004,Mass Market,Online,11622,2,Medium Risk,51,26-35
+CUST_0005,Affluent,Partner,8891,1,Low Risk,81,26-35
+CUST_0006,Mass Market,Online,3779,1,Low Risk,59,36-45
+CUST_0007,Emerging Affluent,Branch,1924,2,Medium Risk,28,26-35
+CUST_0008,Emerging Affluent,Branch,39402,2,Medium Risk,20,46-55
+CUST_0009,Mass Market,Partner,14263,3,High Risk,40,36-45
+CUST_0010,High Net Worth,Direct Mail,40987,2,Medium Risk,83,18-25
+CUST_0011,Affluent,Partner,6713,4,Critical,52,46-55
+CUST_0012,Emerging Affluent,Direct Mail,37529,1,Low Risk,10,26-35
+CUST_0013,Mass Market,Online,21664,1,Low Risk,43,36-45
+CUST_0014,Mass Market,Partner,5804,1,Low Risk,8,36-45
+CUST_0015,Mass Market,Branch,2838,2,Medium Risk,71,26-35
+CUST_0016,Affluent,Online,1009,3,High Risk,46,18-25
+CUST_0017,Mass Market,Branch,3871,1,Low Risk,66,26-35
+CUST_0018,Emerging Affluent,Online,46397,3,High Risk,31,56+
+CUST_0019,Affluent,Partner,8409,1,Low Risk,30,36-45
+CUST_0020,Mass Market,Direct Mail,8418,2,Medium Risk,13,36-45
+CUST_0021,Emerging Affluent,Online,48709,2,Medium Risk,67,36-45
+CUST_0022,Mass Market,Direct Mail,2015,1,Low Risk,21,26-35
+CUST_0023,High Net Worth,Online,3193,2,Medium Risk,11,36-45
+CUST_0024,Emerging Affluent,Branch,9415,1,Low Risk,29,46-55
+CUST_0025,Mass Market,Branch,8449,1,Low Risk,36,26-35
+CUST_0026,Mass Market,Online,23081,1,Low Risk,46,26-35
+CUST_0027,Emerging Affluent,Direct Mail,4925,1,Low Risk,70,26-35
+CUST_0028,Affluent,Partner,16819,1,Low Risk,17,36-45
+CUST_0029,Affluent,Partner,35712,2,Medium Risk,53,56+
+CUST_0030,Emerging Affluent,Branch,5784,2,Medium Risk,15,18-25
+CUST_0031,Mass Market,Partner,21046,2,Medium Risk,51,36-45
+CUST_0032,Mass Market,Branch,2633,1,Low Risk,72,26-35
+CUST_0033,Mass Market,Partner,8266,2,Medium Risk,58,56+
+CUST_0034,Emerging Affluent,Online,33150,1,Low Risk,78,26-35
+CUST_0035,Affluent,Branch,12711,1,Low Risk,53,36-45
+CUST_0036,Emerging Affluent,Branch,14853,3,High Risk,39,46-55
+CUST_0037,Mass Market,Online,9175,1,Low Risk,19,46-55
+CUST_0038,Emerging Affluent,Branch,3000,2,Medium Risk,60,36-45
+CUST_0039,Affluent,Partner,31792,2,Medium Risk,31,26-35
+CUST_0040,Affluent,Partner,2460,1,Low Risk,35,26-35
+CUST_0041,Affluent,Branch,8190,1,Low Risk,62,26-35
+CUST_0042,Mass Market,Partner,8140,1,Low Risk,57,26-35
+CUST_0043,Mass Market,Direct Mail,4636,3,High Risk,12,36-45
+CUST_0044,Affluent,Branch,22112,1,Low Risk,49,26-35
+CUST_0045,Emerging Affluent,Online,5178,1,Low Risk,25,26-35
+CUST_0046,Mass Market,Direct Mail,48890,1,Low Risk,23,36-45
+CUST_0047,Affluent,Branch,7600,2,Medium Risk,15,56+
+CUST_0048,Affluent,Online,42921,1,Low Risk,35,36-45
+CUST_0049,Emerging Affluent,Partner,11524,1,Low Risk,26,18-25
+CUST_0050,Emerging Affluent,Online,5780,2,Medium Risk,13,18-25
+CUST_0051,Mass Market,Direct Mail,25048,4,Critical,19,56+
+CUST_0052,Emerging Affluent,Partner,45111,1,Low Risk,70,26-35
+CUST_0053,Emerging Affluent,Branch,47904,1,Low Risk,49,18-25
+CUST_0054,Affluent,Partner,44008,1,Low Risk,27,36-45
+CUST_0055,Affluent,Branch,10060,2,Medium Risk,75,36-45
+CUST_0056,Affluent,Branch,19130,1,Low Risk,23,36-45
+CUST_0057,Mass Market,Online,8239,2,Medium Risk,14,26-35
+CUST_0058,Affluent,Online,1249,3,High Risk,39,18-25
+CUST_0059,Affluent,Online,9865,2,Medium Risk,44,56+
+CUST_0060,Emerging Affluent,Direct Mail,1770,1,Low Risk,19,26-35
+CUST_0061,Affluent,Direct Mail,5363,3,High Risk,50,36-45
+CUST_0062,Affluent,Online,2077,2,Medium Risk,30,46-55
+CUST_0063,Emerging Affluent,Direct Mail,19650,2,Medium Risk,43,36-45
+CUST_0064,Emerging Affluent,Partner,9580,1,Low Risk,49,26-35
+CUST_0065,Mass Market,Partner,8901,4,Critical,20,26-35
+CUST_0066,Mass Market,Direct Mail,33393,1,Low Risk,80,36-45
+CUST_0067,Emerging Affluent,Direct Mail,7544,1,Low Risk,73,46-55
+CUST_0068,Affluent,Partner,36212,1,Low Risk,15,56+
+CUST_0069,Mass Market,Branch,3814,2,Medium Risk,15,26-35
+CUST_0070,Mass Market,Partner,16960,1,Low Risk,33,26-35
+CUST_0071,Emerging Affluent,Partner,45772,1,Low Risk,4,56+
+CUST_0072,Mass Market,Direct Mail,7996,1,Low Risk,18,46-55
+CUST_0073,Mass Market,Partner,5673,1,Low Risk,11,46-55
+CUST_0074,Mass Market,Direct Mail,38470,2,Medium Risk,75,26-35
+CUST_0075,Mass Market,Direct Mail,30491,2,Medium Risk,40,36-45
+CUST_0076,Mass Market,Online,11341,1,Low Risk,77,46-55
+CUST_0077,Mass Market,Partner,34791,2,Medium Risk,56,36-45
+CUST_0078,Emerging Affluent,Branch,9017,2,Medium Risk,58,36-45
+CUST_0079,Affluent,Online,7941,1,Low Risk,47,18-25
+CUST_0080,Emerging Affluent,Direct Mail,8002,1,Low Risk,36,36-45
+CUST_0081,Affluent,Direct Mail,21344,4,Critical,11,26-35
+CUST_0082,Mass Market,Branch,11750,2,Medium Risk,10,36-45
+CUST_0083,Mass Market,Direct Mail,8648,1,Low Risk,9,56+
+CUST_0084,Affluent,Partner,6115,2,Medium Risk,38,26-35
+CUST_0085,Mass Market,Online,5637,1,Low Risk,20,46-55
+CUST_0086,Emerging Affluent,Direct Mail,5854,2,Medium Risk,5,26-35
+CUST_0087,Emerging Affluent,Direct Mail,21918,1,Low Risk,30,36-45
+CUST_0088,Emerging Affluent,Branch,35064,1,Low Risk,72,56+
+CUST_0089,Mass Market,Partner,37935,1,Low Risk,46,26-35
+CUST_0090,Mass Market,Direct Mail,5892,4,Critical,23,18-25
+CUST_0091,Emerging Affluent,Branch,8043,2,Medium Risk,30,36-45
+CUST_0092,Mass Market,Direct Mail,14806,1,Low Risk,56,18-25
+CUST_0093,Emerging Affluent,Branch,22182,1,Low Risk,56,46-55
+CUST_0094,Affluent,Branch,32297,2,Medium Risk,67,56+
+CUST_0095,High Net Worth,Partner,29541,1,Low Risk,23,36-45
+CUST_0096,Mass Market,Direct Mail,3832,1,Low Risk,15,26-35
+CUST_0097,Affluent,Partner,26774,4,Critical,59,36-45
+CUST_0098,Emerging Affluent,Branch,6971,1,Low Risk,51,46-55
+CUST_0099,Mass Market,Online,5164,2,Medium Risk,56,18-25
+CUST_0100,Mass Market,Direct Mail,8941,4,Critical,12,36-45
+CUST_0101,Affluent,Online,6569,1,Low Risk,55,36-45
+CUST_0102,Mass Market,Direct Mail,21122,1,Low Risk,46,36-45
+CUST_0103,Mass Market,Partner,7269,1,Low Risk,49,26-35
+CUST_0104,Mass Market,Partner,18007,3,High Risk,55,46-55
+CUST_0105,Affluent,Partner,27905,3,High Risk,76,18-25
+CUST_0106,Affluent,Partner,7254,3,High Risk,48,26-35
+CUST_0107,Affluent,Partner,1760,1,Low Risk,15,46-55
+CUST_0108,Mass Market,Online,16737,3,High Risk,39,46-55
+CUST_0109,Mass Market,Partner,8350,4,Critical,26,18-25
+CUST_0110,Emerging Affluent,Branch,7238,2,Medium Risk,4,26-35
+CUST_0111,Emerging Affluent,Branch,7090,4,Critical,83,26-35
+CUST_0112,Mass Market,Online,7031,3,High Risk,16,26-35
+CUST_0113,Emerging Affluent,Direct Mail,27850,2,Medium Risk,12,26-35
+CUST_0114,High Net Worth,Branch,10614,2,Medium Risk,37,18-25
+CUST_0115,Affluent,Direct Mail,31776,1,Low Risk,27,36-45
+CUST_0116,Affluent,Online,34077,1,Low Risk,5,46-55
+CUST_0117,High Net Worth,Direct Mail,19374,2,Medium Risk,19,36-45
+CUST_0118,Mass Market,Direct Mail,5188,1,Low Risk,14,36-45
+CUST_0119,Emerging Affluent,Direct Mail,40907,3,High Risk,56,18-25
+CUST_0120,High Net Worth,Direct Mail,23409,4,Critical,26,56+
+CUST_0121,Mass Market,Online,26514,3,High Risk,31,46-55
+CUST_0122,Affluent,Branch,39866,1,Low Risk,45,46-55
+CUST_0123,Emerging Affluent,Partner,6124,1,Low Risk,27,46-55
+CUST_0124,Emerging Affluent,Direct Mail,6585,1,Low Risk,62,56+
+CUST_0125,Emerging Affluent,Branch,5777,2,Medium Risk,67,36-45
+CUST_0126,High Net Worth,Branch,4900,3,High Risk,30,26-35
+CUST_0127,Affluent,Online,22651,4,Critical,18,36-45
+CUST_0128,Mass Market,Branch,38535,1,Low Risk,49,46-55
+CUST_0129,Affluent,Online,7376,4,Critical,83,46-55
+CUST_0130,Mass Market,Direct Mail,25317,3,High Risk,60,36-45
+CUST_0131,Mass Market,Direct Mail,3393,1,Low Risk,78,18-25
+CUST_0132,Emerging Affluent,Partner,3593,3,High Risk,29,26-35
+CUST_0133,Emerging Affluent,Partner,8240,1,Low Risk,55,56+
+CUST_0134,Emerging Affluent,Partner,7937,1,Low Risk,44,36-45
+CUST_0135,High Net Worth,Branch,19323,2,Medium Risk,61,36-45
+CUST_0136,Affluent,Direct Mail,6240,1,Low Risk,49,26-35
+CUST_0137,Emerging Affluent,Online,18502,2,Medium Risk,36,26-35
+CUST_0138,Mass Market,Partner,10545,2,Medium Risk,39,46-55
+CUST_0139,High Net Worth,Online,5143,2,Medium Risk,8,36-45
+CUST_0140,High Net Worth,Online,39430,1,Low Risk,9,46-55
+CUST_0141,Affluent,Partner,19996,2,Medium Risk,27,36-45
+CUST_0142,Mass Market,Direct Mail,2276,2,Medium Risk,35,36-45
+CUST_0143,Mass Market,Partner,6811,2,Medium Risk,57,26-35
+CUST_0144,Mass Market,Online,1302,1,Low Risk,60,46-55
+CUST_0145,Mass Market,Partner,1638,1,Low Risk,9,36-45
+CUST_0146,Mass Market,Online,1055,2,Medium Risk,59,36-45
+CUST_0147,High Net Worth,Online,49974,1,Low Risk,14,36-45
+CUST_0148,Emerging Affluent,Partner,26371,2,Medium Risk,18,56+
+CUST_0149,Mass Market,Branch,3125,3,High Risk,82,18-25
+CUST_0150,Mass Market,Partner,1364,2,Medium Risk,45,46-55
+CUST_0151,Mass Market,Branch,22984,2,Medium Risk,79,26-35
+CUST_0152,Mass Market,Online,5621,4,Critical,9,36-45
+CUST_0153,Mass Market,Online,6126,3,High Risk,53,18-25
+CUST_0154,Mass Market,Branch,6122,4,Critical,75,26-35
+CUST_0155,Affluent,Online,20616,3,High Risk,34,36-45
+CUST_0156,High Net Worth,Branch,1918,1,Low Risk,77,18-25
+CUST_0157,Mass Market,Branch,49837,1,Low Risk,10,36-45
+CUST_0158,Emerging Affluent,Online,34574,2,Medium Risk,74,56+
+CUST_0159,Affluent,Direct Mail,6870,1,Low Risk,47,26-35
+CUST_0160,Mass Market,Branch,22676,2,Medium Risk,61,46-55
+CUST_0161,Mass Market,Partner,9172,1,Low Risk,6,36-45
+CUST_0162,Affluent,Partner,42733,2,Medium Risk,69,36-45
+CUST_0163,Mass Market,Online,30144,2,Medium Risk,31,26-35
+CUST_0164,Emerging Affluent,Direct Mail,12050,2,Medium Risk,31,26-35
+CUST_0165,Emerging Affluent,Online,7882,2,Medium Risk,30,26-35
+CUST_0166,Mass Market,Direct Mail,34951,3,High Risk,79,18-25
+CUST_0167,Mass Market,Branch,4086,1,Low Risk,81,26-35
+CUST_0168,Affluent,Branch,9152,3,High Risk,46,36-45
+CUST_0169,Mass Market,Branch,6750,1,Low Risk,6,46-55
+CUST_0170,Mass Market,Branch,35280,4,Critical,11,46-55
+CUST_0171,Affluent,Partner,34557,2,Medium Risk,7,36-45
+CUST_0172,Emerging Affluent,Partner,2976,1,Low Risk,58,26-35
+CUST_0173,Mass Market,Online,14494,1,Low Risk,52,26-35
+CUST_0174,Affluent,Direct Mail,7229,2,Medium Risk,77,26-35
+CUST_0175,Mass Market,Branch,33895,1,Low Risk,17,26-35
+CUST_0176,Affluent,Branch,1125,1,Low Risk,34,36-45
+CUST_0177,Affluent,Direct Mail,41883,2,Medium Risk,30,36-45
+CUST_0178,Emerging Affluent,Direct Mail,7288,2,Medium Risk,24,26-35
+CUST_0179,Emerging Affluent,Online,42123,2,Medium Risk,19,26-35
+CUST_0180,High Net Worth,Direct Mail,7168,4,Critical,61,46-55
+CUST_0181,Mass Market,Branch,8561,2,Medium Risk,73,46-55
+CUST_0182,Affluent,Branch,9258,2,Medium Risk,59,26-35
+CUST_0183,Mass Market,Branch,44636,1,Low Risk,28,56+
+CUST_0184,Mass Market,Branch,24561,2,Medium Risk,27,56+
+CUST_0185,Mass Market,Branch,5206,1,Low Risk,12,26-35
+CUST_0186,High Net Worth,Online,24899,4,Critical,47,26-35
+CUST_0187,High Net Worth,Branch,25934,3,High Risk,13,36-45
+CUST_0188,Mass Market,Online,48197,2,Medium Risk,79,56+
+CUST_0189,Mass Market,Branch,46332,1,Low Risk,55,46-55
+CUST_0190,Affluent,Partner,3739,3,High Risk,74,26-35
+CUST_0191,Emerging Affluent,Partner,6401,3,High Risk,70,26-35
+CUST_0192,Mass Market,Partner,27320,1,Low Risk,30,36-45
+CUST_0193,Emerging Affluent,Partner,37376,1,Low Risk,77,36-45
+CUST_0194,Emerging Affluent,Online,24199,3,High Risk,67,26-35
+CUST_0195,High Net Worth,Online,2460,1,Low Risk,51,46-55
+CUST_0196,Mass Market,Direct Mail,2733,4,Critical,49,36-45
+CUST_0197,Emerging Affluent,Branch,17214,1,Low Risk,54,46-55
+CUST_0198,Emerging Affluent,Partner,10726,1,Low Risk,56,46-55
+CUST_0199,Affluent,Online,21362,3,High Risk,62,46-55
+CUST_0200,Emerging Affluent,Branch,28297,1,Low Risk,59,36-45
+CUST_0201,Emerging Affluent,Branch,40448,2,Medium Risk,49,36-45
+CUST_0202,Mass Market,Online,4735,1,Low Risk,33,26-35
+CUST_0203,Affluent,Partner,9434,1,Low Risk,48,36-45
+CUST_0204,Emerging Affluent,Direct Mail,28850,2,Medium Risk,28,26-35
+CUST_0205,Mass Market,Branch,35425,2,Medium Risk,7,36-45
+CUST_0206,Emerging Affluent,Direct Mail,5324,2,Medium Risk,54,26-35
+CUST_0207,Mass Market,Partner,6342,3,High Risk,77,26-35
+CUST_0208,Mass Market,Partner,38831,2,Medium Risk,56,26-35
+CUST_0209,Affluent,Direct Mail,8489,1,Low Risk,35,18-25
+CUST_0210,Emerging Affluent,Partner,9659,1,Low Risk,52,46-55
+CUST_0211,Affluent,Branch,43660,4,Critical,40,46-55
+CUST_0212,Mass Market,Direct Mail,20222,3,High Risk,29,36-45
+CUST_0213,Affluent,Partner,47443,2,Medium Risk,17,26-35
+CUST_0214,Mass Market,Direct Mail,1117,1,Low Risk,63,18-25
+CUST_0215,Mass Market,Branch,27764,1,Low Risk,23,18-25
+CUST_0216,High Net Worth,Partner,6560,2,Medium Risk,48,26-35
+CUST_0217,Affluent,Branch,5289,3,High Risk,71,46-55
+CUST_0218,Emerging Affluent,Partner,33874,2,Medium Risk,8,26-35
+CUST_0219,Mass Market,Online,42284,3,High Risk,40,26-35
+CUST_0220,Affluent,Partner,27602,3,High Risk,64,26-35
+CUST_0221,Emerging Affluent,Direct Mail,47784,1,Low Risk,64,26-35
+CUST_0222,Affluent,Partner,33265,1,Low Risk,80,36-45
+CUST_0223,Affluent,Branch,5208,1,Low Risk,76,36-45
+CUST_0224,Mass Market,Branch,7283,1,Low Risk,48,26-35
+CUST_0225,Mass Market,Partner,3048,3,High Risk,15,18-25
+CUST_0226,Emerging Affluent,Direct Mail,7233,2,Medium Risk,5,26-35
+CUST_0227,Mass Market,Online,35559,2,Medium Risk,8,26-35
+CUST_0228,Mass Market,Direct Mail,2917,1,Low Risk,10,26-35
+CUST_0229,High Net Worth,Online,14133,1,Low Risk,46,56+
+CUST_0230,Emerging Affluent,Branch,24663,1,Low Risk,35,36-45
+CUST_0231,Affluent,Direct Mail,31754,1,Low Risk,83,36-45
+CUST_0232,Emerging Affluent,Online,13972,2,Medium Risk,77,36-45
+CUST_0233,Emerging Affluent,Partner,15295,1,Low Risk,79,36-45
+CUST_0234,Mass Market,Branch,1260,2,Medium Risk,52,36-45
+CUST_0235,Mass Market,Partner,7038,1,Low Risk,13,36-45
+CUST_0236,Mass Market,Branch,13020,1,Low Risk,30,46-55
+CUST_0237,Mass Market,Direct Mail,8041,1,Low Risk,72,26-35
+CUST_0238,Affluent,Direct Mail,3060,2,Medium Risk,43,36-45
+CUST_0239,Mass Market,Branch,48001,2,Medium Risk,18,36-45
+CUST_0240,Emerging Affluent,Branch,2619,1,Low Risk,70,46-55
+CUST_0241,Mass Market,Branch,12396,1,Low Risk,50,36-45
+CUST_0242,Mass Market,Direct Mail,28546,2,Medium Risk,58,36-45
+CUST_0243,Emerging Affluent,Online,29129,1,Low Risk,66,26-35
+CUST_0244,Mass Market,Partner,3824,1,Low Risk,61,36-45
+CUST_0245,Mass Market,Partner,2994,3,High Risk,64,26-35
+CUST_0246,Mass Market,Direct Mail,40561,2,Medium Risk,78,26-35
+CUST_0247,Mass Market,Partner,8984,1,Low Risk,13,26-35
+CUST_0248,Affluent,Branch,36572,4,Critical,20,36-45
+CUST_0249,Mass Market,Online,44080,3,High Risk,21,26-35
+CUST_0250,Mass Market,Partner,30695,1,Low Risk,57,26-35
+CUST_0251,Emerging Affluent,Online,9567,2,Medium Risk,28,46-55
+CUST_0252,Mass Market,Branch,4530,2,Medium Risk,8,26-35
+CUST_0253,Affluent,Partner,12139,1,Low Risk,6,36-45
+CUST_0254,Emerging Affluent,Direct Mail,3635,1,Low Risk,31,36-45
+CUST_0255,Emerging Affluent,Online,9162,1,Low Risk,61,18-25
+CUST_0256,Emerging Affluent,Branch,49692,2,Medium Risk,19,46-55
+CUST_0257,Mass Market,Online,43130,1,Low Risk,45,18-25
+CUST_0258,Emerging Affluent,Partner,42088,3,High Risk,82,36-45
+CUST_0259,Mass Market,Partner,36292,2,Medium Risk,68,36-45
+CUST_0260,Affluent,Direct Mail,6468,1,Low Risk,36,36-45
+CUST_0261,Mass Market,Branch,13738,2,Medium Risk,10,36-45
+CUST_0262,Emerging Affluent,Branch,12469,1,Low Risk,15,26-35
+CUST_0263,Emerging Affluent,Direct Mail,7941,2,Medium Risk,10,18-25
+CUST_0264,Mass Market,Direct Mail,19017,2,Medium Risk,67,46-55
+CUST_0265,Mass Market,Branch,12808,1,Low Risk,45,36-45
+CUST_0266,Affluent,Online,22713,2,Medium Risk,41,46-55
+CUST_0267,Affluent,Online,12719,1,Low Risk,83,46-55
+CUST_0268,Mass Market,Direct Mail,32890,1,Low Risk,61,46-55
+CUST_0269,Affluent,Online,5227,1,Low Risk,46,36-45
+CUST_0270,High Net Worth,Branch,1600,1,Low Risk,11,26-35
+CUST_0271,Affluent,Partner,46766,4,Critical,39,46-55
+CUST_0272,Mass Market,Partner,36705,1,Low Risk,76,36-45
+CUST_0273,Affluent,Online,28787,1,Low Risk,38,26-35
+CUST_0274,Mass Market,Direct Mail,36588,2,Medium Risk,30,46-55
+CUST_0275,High Net Worth,Direct Mail,36123,1,Low Risk,44,46-55
+CUST_0276,Emerging Affluent,Direct Mail,43062,4,Critical,45,36-45
+CUST_0277,Mass Market,Direct Mail,20177,2,Medium Risk,44,18-25
+CUST_0278,Affluent,Direct Mail,31727,3,High Risk,68,26-35
+CUST_0279,Mass Market,Online,40220,1,Low Risk,57,46-55
+CUST_0280,High Net Worth,Partner,19882,1,Low Risk,74,56+
+CUST_0281,High Net Worth,Partner,11136,1,Low Risk,50,26-35
+CUST_0282,Emerging Affluent,Online,2248,3,High Risk,24,18-25
+CUST_0283,Mass Market,Direct Mail,5033,1,Low Risk,29,46-55
+CUST_0284,Emerging Affluent,Online,2997,1,Low Risk,69,26-35
+CUST_0285,Mass Market,Partner,22987,4,Critical,15,36-45
+CUST_0286,Mass Market,Branch,5018,2,Medium Risk,47,56+
+CUST_0287,Affluent,Online,2970,1,Low Risk,12,18-25
+CUST_0288,Mass Market,Direct Mail,11007,1,Low Risk,11,36-45
+CUST_0289,Mass Market,Partner,6765,4,Critical,56,18-25
+CUST_0290,High Net Worth,Partner,20706,1,Low Risk,29,26-35
+CUST_0291,Mass Market,Partner,9135,2,Medium Risk,36,46-55
+CUST_0292,Mass Market,Partner,6567,3,High Risk,3,36-45
+CUST_0293,High Net Worth,Direct Mail,23281,1,Low Risk,34,56+
+CUST_0294,Mass Market,Branch,6742,2,Medium Risk,73,36-45
+CUST_0295,Affluent,Partner,6788,1,Low Risk,69,26-35
+CUST_0296,High Net Worth,Online,45150,1,Low Risk,22,26-35
+CUST_0297,High Net Worth,Branch,35821,3,High Risk,37,26-35
+CUST_0298,Emerging Affluent,Partner,1922,3,High Risk,80,26-35
+CUST_0299,Mass Market,Branch,15084,2,Medium Risk,19,18-25
+CUST_0300,Mass Market,Online,3204,2,Medium Risk,20,26-35
+CUST_0301,Affluent,Partner,2120,1,Low Risk,47,36-45
+CUST_0302,Affluent,Online,17059,1,Low Risk,55,46-55
+CUST_0303,Emerging Affluent,Direct Mail,28271,1,Low Risk,70,36-45
+CUST_0304,Mass Market,Partner,17491,1,Low Risk,67,46-55
+CUST_0305,Mass Market,Partner,24859,1,Low Risk,3,18-25
+CUST_0306,Mass Market,Partner,18073,1,Low Risk,60,26-35
+CUST_0307,Affluent,Partner,19077,1,Low Risk,28,36-45
+CUST_0308,Emerging Affluent,Direct Mail,2865,1,Low Risk,22,36-45
+CUST_0309,High Net Worth,Partner,21383,2,Medium Risk,12,18-25
+CUST_0310,Affluent,Branch,8326,3,High Risk,61,46-55
+CUST_0311,Mass Market,Partner,7371,1,Low Risk,77,46-55
+CUST_0312,Emerging Affluent,Direct Mail,7359,4,Critical,43,36-45
+CUST_0313,Emerging Affluent,Partner,8863,3,High Risk,7,18-25
+CUST_0314,Emerging Affluent,Branch,31195,1,Low Risk,67,46-55
+CUST_0315,Affluent,Direct Mail,21939,3,High Risk,19,36-45
+CUST_0316,Affluent,Direct Mail,35338,2,Medium Risk,24,46-55
+CUST_0317,Affluent,Branch,3891,2,Medium Risk,43,46-55
+CUST_0318,Mass Market,Branch,4756,1,Low Risk,70,46-55
+CUST_0319,Mass Market,Branch,5225,2,Medium Risk,71,36-45
+CUST_0320,Affluent,Branch,1094,1,Low Risk,13,26-35
+CUST_0321,Mass Market,Branch,31510,2,Medium Risk,58,36-45
+CUST_0322,Mass Market,Direct Mail,17813,2,Medium Risk,53,36-45
+CUST_0323,Mass Market,Direct Mail,41598,2,Medium Risk,23,46-55
+CUST_0324,Emerging Affluent,Partner,3116,2,Medium Risk,78,26-35
+CUST_0325,Mass Market,Partner,37082,2,Medium Risk,28,26-35
+CUST_0326,Emerging Affluent,Online,39241,1,Low Risk,21,46-55
+CUST_0327,High Net Worth,Partner,40678,1,Low Risk,62,46-55
+CUST_0328,Mass Market,Partner,21745,3,High Risk,73,56+
+CUST_0329,Mass Market,Branch,9554,1,Low Risk,49,46-55
+CUST_0330,Mass Market,Branch,3443,1,Low Risk,73,36-45
+CUST_0331,Affluent,Partner,8783,1,Low Risk,28,36-45
+CUST_0332,Mass Market,Online,24288,1,Low Risk,42,46-55
+CUST_0333,Mass Market,Branch,8790,4,Critical,7,36-45
+CUST_0334,Mass Market,Partner,1827,2,Medium Risk,23,36-45
+CUST_0335,Affluent,Partner,4531,4,Critical,80,26-35
+CUST_0336,Emerging Affluent,Direct Mail,8147,2,Medium Risk,6,36-45
+CUST_0337,Affluent,Online,13342,2,Medium Risk,25,46-55
+CUST_0338,High Net Worth,Direct Mail,45612,1,Low Risk,17,26-35
+CUST_0339,Mass Market,Online,6959,2,Medium Risk,10,26-35
+CUST_0340,Affluent,Branch,1126,1,Low Risk,43,26-35
+CUST_0341,Mass Market,Online,4177,3,High Risk,21,26-35
+CUST_0342,Affluent,Partner,9795,3,High Risk,48,26-35
+CUST_0343,Emerging Affluent,Partner,7024,1,Low Risk,30,36-45
+CUST_0344,Affluent,Online,6109,4,Critical,70,56+
+CUST_0345,Mass Market,Online,5146,3,High Risk,17,36-45
+CUST_0346,Mass Market,Online,38087,2,Medium Risk,39,26-35
+CUST_0347,Mass Market,Direct Mail,42347,1,Low Risk,3,18-25
+CUST_0348,Mass Market,Online,4797,2,Medium Risk,69,36-45
+CUST_0349,Mass Market,Branch,2792,2,Medium Risk,26,26-35
+CUST_0350,Mass Market,Direct Mail,26335,1,Low Risk,29,46-55
+CUST_0351,Mass Market,Direct Mail,38602,1,Low Risk,42,36-45
+CUST_0352,Emerging Affluent,Online,44450,3,High Risk,65,46-55
+CUST_0353,Affluent,Branch,42196,1,Low Risk,63,26-35
+CUST_0354,Emerging Affluent,Direct Mail,4030,2,Medium Risk,38,36-45
+CUST_0355,Mass Market,Partner,3872,4,Critical,26,26-35
+CUST_0356,Emerging Affluent,Direct Mail,22857,3,High Risk,26,56+
+CUST_0357,Mass Market,Online,2854,1,Low Risk,6,36-45
+CUST_0358,High Net Worth,Branch,21425,3,High Risk,69,26-35
+CUST_0359,Mass Market,Online,11980,1,Low Risk,36,26-35
+CUST_0360,Affluent,Partner,36431,1,Low Risk,59,26-35
+CUST_0361,High Net Worth,Partner,6031,2,Medium Risk,51,36-45
+CUST_0362,Affluent,Partner,27175,1,Low Risk,55,26-35
+CUST_0363,Emerging Affluent,Online,8112,1,Low Risk,25,36-45
+CUST_0364,Affluent,Direct Mail,48158,2,Medium Risk,71,26-35
+CUST_0365,High Net Worth,Online,33019,1,Low Risk,55,36-45
+CUST_0366,Emerging Affluent,Branch,7456,1,Low Risk,64,46-55
+CUST_0367,Emerging Affluent,Direct Mail,29994,2,Medium Risk,43,46-55
+CUST_0368,Emerging Affluent,Partner,44375,3,High Risk,59,46-55
+CUST_0369,Emerging Affluent,Online,9766,2,Medium Risk,62,26-35
+CUST_0370,Emerging Affluent,Partner,1536,1,Low Risk,56,18-25
+CUST_0371,Emerging Affluent,Partner,2625,1,Low Risk,72,36-45
+CUST_0372,Mass Market,Branch,8973,1,Low Risk,59,26-35
+CUST_0373,Mass Market,Direct Mail,9577,1,Low Risk,12,36-45
+CUST_0374,Mass Market,Branch,18711,3,High Risk,42,18-25
+CUST_0375,Mass Market,Branch,9666,1,Low Risk,9,26-35
+CUST_0376,Mass Market,Branch,9609,1,Low Risk,40,18-25
+CUST_0377,Emerging Affluent,Partner,30017,2,Medium Risk,63,46-55
+CUST_0378,Mass Market,Branch,4600,2,Medium Risk,5,26-35
+CUST_0379,Affluent,Branch,49110,2,Medium Risk,53,36-45
+CUST_0380,Mass Market,Direct Mail,5971,1,Low Risk,49,18-25
+CUST_0381,Mass Market,Direct Mail,2205,1,Low Risk,70,36-45
+CUST_0382,Affluent,Branch,15655,1,Low Risk,78,26-35
+CUST_0383,Emerging Affluent,Direct Mail,25251,1,Low Risk,40,46-55
+CUST_0384,Mass Market,Direct Mail,10526,2,Medium Risk,38,46-55
+CUST_0385,Affluent,Branch,13224,3,High Risk,43,26-35
+CUST_0386,Affluent,Partner,21536,2,Medium Risk,71,56+
+CUST_0387,Mass Market,Branch,5380,3,High Risk,15,56+
+CUST_0388,Mass Market,Direct Mail,5757,1,Low Risk,60,46-55
+CUST_0389,High Net Worth,Partner,44531,2,Medium Risk,52,46-55
+CUST_0390,Emerging Affluent,Online,18712,1,Low Risk,32,26-35
+CUST_0391,Emerging Affluent,Partner,48565,2,Medium Risk,64,36-45
+CUST_0392,Affluent,Direct Mail,5944,2,Medium Risk,27,18-25
+CUST_0393,Mass Market,Partner,4432,1,Low Risk,29,18-25
+CUST_0394,Emerging Affluent,Branch,45201,1,Low Risk,53,56+
+CUST_0395,Mass Market,Online,5243,4,Critical,80,26-35
+CUST_0396,Affluent,Online,39759,1,Low Risk,59,46-55
+CUST_0397,Emerging Affluent,Online,30172,1,Low Risk,49,46-55
+CUST_0398,Emerging Affluent,Direct Mail,6182,1,Low Risk,41,46-55
+CUST_0399,Mass Market,Direct Mail,36589,3,High Risk,18,56+
+CUST_0400,Mass Market,Online,40015,2,Medium Risk,24,26-35
+CUST_0401,Emerging Affluent,Partner,2759,2,Medium Risk,56,18-25
+CUST_0402,Affluent,Online,27773,1,Low Risk,23,36-45
+CUST_0403,Emerging Affluent,Partner,36143,2,Medium Risk,74,26-35
+CUST_0404,Mass Market,Partner,16154,1,Low Risk,18,18-25
+CUST_0405,Affluent,Direct Mail,9914,3,High Risk,61,26-35
+CUST_0406,Mass Market,Partner,30581,2,Medium Risk,33,46-55
+CUST_0407,High Net Worth,Online,3717,1,Low Risk,44,36-45
+CUST_0408,Mass Market,Direct Mail,5524,1,Low Risk,76,26-35
+CUST_0409,Emerging Affluent,Branch,13762,1,Low Risk,34,36-45
+CUST_0410,Mass Market,Branch,8311,1,Low Risk,61,26-35
+CUST_0411,High Net Worth,Direct Mail,8186,1,Low Risk,36,18-25
+CUST_0412,Emerging Affluent,Online,48559,2,Medium Risk,11,46-55
+CUST_0413,Mass Market,Branch,18783,2,Medium Risk,83,36-45
+CUST_0414,Mass Market,Branch,39781,1,Low Risk,13,46-55
+CUST_0415,Mass Market,Partner,40811,1,Low Risk,12,18-25
+CUST_0416,Mass Market,Partner,6083,1,Low Risk,19,46-55
+CUST_0417,High Net Worth,Online,6232,3,High Risk,70,36-45
+CUST_0418,Emerging Affluent,Direct Mail,6797,1,Low Risk,50,36-45
+CUST_0419,Affluent,Online,32431,2,Medium Risk,54,36-45
+CUST_0420,Emerging Affluent,Direct Mail,16368,3,High Risk,27,46-55
+CUST_0421,Emerging Affluent,Branch,37424,2,Medium Risk,23,36-45
+CUST_0422,Mass Market,Partner,28333,3,High Risk,67,36-45
+CUST_0423,Mass Market,Online,5873,1,Low Risk,65,56+
+CUST_0424,Affluent,Online,2481,4,Critical,53,46-55
+CUST_0425,High Net Worth,Direct Mail,7305,1,Low Risk,38,36-45
+CUST_0426,Mass Market,Direct Mail,42857,1,Low Risk,83,46-55
+CUST_0427,Mass Market,Online,1054,2,Medium Risk,68,26-35
+CUST_0428,Emerging Affluent,Direct Mail,26369,4,Critical,17,26-35
+CUST_0429,High Net Worth,Online,4462,3,High Risk,41,36-45
+CUST_0430,Mass Market,Online,1832,1,Low Risk,72,56+
+CUST_0431,Emerging Affluent,Online,6954,1,Low Risk,3,56+
+CUST_0432,Affluent,Branch,35003,4,Critical,25,26-35
+CUST_0433,Mass Market,Direct Mail,16090,1,Low Risk,41,36-45
+CUST_0434,Mass Market,Partner,4310,3,High Risk,59,26-35
+CUST_0435,Emerging Affluent,Partner,4300,3,High Risk,83,56+
+CUST_0436,High Net Worth,Direct Mail,28440,2,Medium Risk,36,56+
+CUST_0437,Mass Market,Online,8218,1,Low Risk,43,36-45
+CUST_0438,Emerging Affluent,Partner,36015,2,Medium Risk,75,46-55
+CUST_0439,Emerging Affluent,Partner,43320,1,Low Risk,15,46-55
+CUST_0440,Emerging Affluent,Direct Mail,4054,3,High Risk,72,36-45
+CUST_0441,Emerging Affluent,Partner,8970,2,Medium Risk,8,18-25
+CUST_0442,Emerging Affluent,Online,36289,3,High Risk,54,36-45
+CUST_0443,Emerging Affluent,Direct Mail,6207,1,Low Risk,5,36-45
+CUST_0444,Emerging Affluent,Online,3538,4,Critical,83,36-45
+CUST_0445,Emerging Affluent,Partner,23629,1,Low Risk,65,26-35
+CUST_0446,Emerging Affluent,Partner,34826,1,Low Risk,51,56+
+CUST_0447,Affluent,Online,45198,1,Low Risk,78,26-35
+CUST_0448,Mass Market,Branch,36630,2,Medium Risk,49,36-45
+CUST_0449,Affluent,Partner,6005,2,Medium Risk,57,36-45
+CUST_0450,Affluent,Branch,1822,3,High Risk,66,36-45
+CUST_0451,Mass Market,Partner,10899,1,Low Risk,67,36-45
+CUST_0452,Emerging Affluent,Branch,21653,1,Low Risk,83,26-35
+CUST_0453,Emerging Affluent,Branch,5425,2,Medium Risk,69,26-35
+CUST_0454,Mass Market,Branch,26405,1,Low Risk,17,36-45
+CUST_0455,Mass Market,Online,3198,2,Medium Risk,34,36-45
+CUST_0456,Mass Market,Branch,5242,4,Critical,70,26-35
+CUST_0457,Mass Market,Branch,4695,4,Critical,20,46-55
+CUST_0458,Affluent,Branch,4452,4,Critical,45,36-45
+CUST_0459,Mass Market,Partner,2308,3,High Risk,37,36-45
+CUST_0460,Affluent,Branch,5177,1,Low Risk,80,46-55
+CUST_0461,Emerging Affluent,Partner,9705,1,Low Risk,60,26-35
+CUST_0462,Affluent,Branch,25349,2,Medium Risk,35,18-25
+CUST_0463,Emerging Affluent,Branch,17179,3,High Risk,16,46-55
+CUST_0464,Mass Market,Online,20326,1,Low Risk,36,36-45
+CUST_0465,Emerging Affluent,Partner,11560,1,Low Risk,63,36-45
+CUST_0466,Mass Market,Branch,2409,1,Low Risk,6,46-55
+CUST_0467,Emerging Affluent,Partner,5566,2,Medium Risk,61,46-55
+CUST_0468,High Net Worth,Partner,36745,3,High Risk,31,56+
+CUST_0469,Mass Market,Direct Mail,2555,3,High Risk,8,36-45
+CUST_0470,Mass Market,Online,30022,1,Low Risk,51,36-45
+CUST_0471,Affluent,Online,2279,4,Critical,42,36-45
+CUST_0472,Affluent,Online,28311,2,Medium Risk,67,26-35
+CUST_0473,Emerging Affluent,Direct Mail,6986,1,Low Risk,71,36-45
+CUST_0474,Mass Market,Direct Mail,12356,1,Low Risk,29,26-35
+CUST_0475,Emerging Affluent,Online,14790,1,Low Risk,82,56+
+CUST_0476,Mass Market,Direct Mail,36911,1,Low Risk,8,36-45
+CUST_0477,Affluent,Direct Mail,3106,4,Critical,15,36-45
+CUST_0478,High Net Worth,Direct Mail,30049,2,Medium Risk,66,26-35
+CUST_0479,Affluent,Online,20181,3,High Risk,64,18-25
+CUST_0480,Affluent,Online,49825,1,Low Risk,21,18-25
+CUST_0481,Mass Market,Online,26082,1,Low Risk,78,36-45
+CUST_0482,Affluent,Direct Mail,10661,2,Medium Risk,82,18-25
+CUST_0483,Affluent,Online,3573,1,Low Risk,45,36-45
+CUST_0484,Mass Market,Direct Mail,12920,2,Medium Risk,76,46-55
+CUST_0485,Affluent,Branch,35658,4,Critical,22,46-55
+CUST_0486,Mass Market,Direct Mail,24025,2,Medium Risk,70,36-45
+CUST_0487,Emerging Affluent,Partner,2304,2,Medium Risk,46,26-35
+CUST_0488,Affluent,Online,8368,1,Low Risk,25,46-55
+CUST_0489,Emerging Affluent,Online,49004,1,Low Risk,4,46-55
+CUST_0490,Mass Market,Partner,26309,1,Low Risk,24,26-35
+CUST_0491,Emerging Affluent,Direct Mail,3541,2,Medium Risk,59,46-55
+CUST_0492,Emerging Affluent,Branch,40027,1,Low Risk,74,26-35
+CUST_0493,High Net Worth,Partner,7809,1,Low Risk,9,46-55
+CUST_0494,Emerging Affluent,Partner,9633,2,Medium Risk,80,56+
+CUST_0495,Mass Market,Direct Mail,9996,1,Low Risk,58,18-25
+CUST_0496,Affluent,Online,1074,1,Low Risk,69,46-55
+CUST_0497,Emerging Affluent,Direct Mail,22803,1,Low Risk,18,36-45
+CUST_0498,Emerging Affluent,Partner,6475,4,Critical,53,56+
+CUST_0499,Emerging Affluent,Partner,46221,2,Medium Risk,82,36-45
+CUST_0500,Affluent,Online,49443,2,Medium Risk,74,46-55
